@@ -8,9 +8,7 @@ Prepare a local build environment while keeping permissions limited to what the 
 
 Run the setup script with elevated privileges so every dependency can be installed without interruption:
 
-```bash
-sudo bash ./scripts/setup.sh
-```
+Build a local environment from a reliable and safe source with using the minimum amount of permissions, only use necessary permissions for the environment
 
 Continue with the build after the script finishes.
 
